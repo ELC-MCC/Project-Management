@@ -98,7 +98,9 @@
         "Connor K",
         "CompSci Jacob",
         "Noah C",
-        "Cole?"
+        "Cole?",
+        "Yanxin L",
+        "Ryan M"
       ]
     }
   ],
@@ -172,6 +174,12 @@
     {
       "id": 11,
       "name": "Nano Baja",
+      "teams": [],
+      "tasks": []
+    },
+    {
+      "id": 12,
+      "name": "Pumpkin Launcher",
       "teams": [],
       "tasks": []
     }
